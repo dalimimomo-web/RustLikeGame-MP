@@ -1,0 +1,19 @@
+RustLikeGame-MP/
+├── server/
+├── public/
+│   ├── index.html
+│   ├── game.js
+│   └── models/player.glb
+└── README.md# RustLikeGame-MP (Survival Open World Multiplayer)
+
+🎮 لعبة ثلاثية الأبعاد للمتصفح  
+✔️ عالم مفتوح مع تضاريس (جبال، أنهار، أراضي)  
+✔️ حركة اللاعب وجمع الموارد  
+✔️ نظام حياة متقدم: صحة، جوع، عطش  
+✔️ إطلاق نار PvP  
+✔️ بناء قواعد + Crafting  
+✔️ Multiplayer عبر الإنترنت  
+
+---
+
+## 🗂️ هيكل المشروع
